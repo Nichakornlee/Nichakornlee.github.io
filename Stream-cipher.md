@@ -26,7 +26,6 @@
 ### ในชีวิตการทำงาน (Workplace / IT & Cybersecurity)
 * **การเชื่อมต่อระบบเครือข่ายระยะไกล (VPN และ SSH):** ในการทำงานสาย IT Support, System Administrator หรือ Network
   
----  
-[กลับไปที่หน้าหลัก](./)
+
 
 
