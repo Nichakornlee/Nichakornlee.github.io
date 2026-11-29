@@ -2,11 +2,11 @@
 
 ## คำนิยามจาก CISSP
 _Stream Cipher: A symmetric key cipher where plaintext digits are combined with a pseudorandom cipher digit stream (keystream). In a stream cipher, each plaintext digit is encrypted one at a time with the corresponding digit of the keystream, to give a digit of the ciphertext stream._
-อ้างอิง: [ISC2 CISSP Student Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
+*อ้างอิง:[ISC2 CISSP Student Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary)*
 
 ## 2. นิยามจากแหล่งอื่นที่น่าเชื่อถือ (NIST CSRC Glossary)
 _Stream Cipher: A symmetric encryption algorithm that operates on a continuous stream of data, typically encrypting one bit or one byte at a time by combining the plaintext with a pseudorandom keystream using an exclusive-OR (XOR) operation._
-อ้างอิง: [National Institute of Standards and Technology (NIST) - CSRC Glossary](https://csrc.nist.gov/glossary)
+*อ้างอิง:[National Institute of Standards and Technology (NIST) - CSRC Glossary](https://csrc.nist.gov/glossary)*
 
 ## 3. คำแปลด้วย GenAI (2 เครื่องมือ)
 
@@ -19,8 +19,8 @@ _Stream Cipher เป็นวิธีการเข้ารหัสข้�
 ## 4. ตัวอย่างการนำไปใช้งานในโลกความเป็นจริง
 
 ### ในชีวิตประจำวัน (Daily Life)
-* **การโทรศัพท์ผ่านเครือข่ายมือถือ (4G / 5G Voice Calls):** เมื่อเราโทรคุยโทรศัพท์ผ่านเครือข่ายมือถือ เสียงพูดของเราจะถูกแปลงเป็นข้อมูลดิจิทัลและส่งออกไปอย่างต่อเนื่องแบบเรียลไทม์ ระบบเครือข่ายจะใช้ Stream Cipher (เช่น อัลกอริทึม **SNOW 3G** หรือ **ZUC**) เพื่อเข้ารหัสเสียงพูดของเราทีละบิตทันที ป้องกันไม่ให้ผู้ไม่หวังดีดักฟังสัญญาณกลางอากาศได้ โดยไม่ทำให้เสียงดีเลย์หรือกระตุก
-* **การเข้าเว็บไซต์และการดูวิดีโอสตรีมมิ่งบนสมาร์ทโฟน (HTTPS / TLS 1.3):** เวลาเราเปิดแอปพลิเคชันดูวิดีโอออนไลน์ (เช่น YouTube, Netflix) หรือเข้าเว็บไซต์ที่ขึ้นต้นด้วย `https://` บนมือถือ เบราว์เซอร์และแอปฯ มักเลือกใช้อัลกอริทึม **ChaCha20** (ซึ่งเป็น Stream Cipher สมัยใหม่) ในการเข้ารหัสข้อมูลที่รับ-ส่งระหว่างมือถือกับเซิร์ฟเวอร์ เนื่องจากทำงานได้รวดเร็วมากและประหยัดพลังงานแบตเตอรี่บนอุปกรณ์พกพา_
+* **การโทรศัพท์ผ่านเครือข่ายมือถือ (4G / 5G Voice Calls):** เมื่อเราโทรคุยโทรศัพท์ผ่านเครือข่ายมือถือ เสียงพูดของเราจะถูกแปลงเป็นข้อมูลดิจิทัลและส่งออกไปอย่างต่อเนื่องแบบเรียลไทม์ ระบบเครือข่ายจะใช้ Stream Cipher เช่น อัลกอริทึม **SNOW 3G** หรือ **ZUC** เพื่อเข้ารหัสเสียงพูดของเราทีละบิตทันที ป้องกันไม่ให้ผู้ไม่หวังดีดักฟังสัญญาณกลางอากาศได้ โดยไม่ทำให้เสียงดีเลย์หรือกระตุก
+* **การเข้าเว็บไซต์และการดูวิดีโอสตรีมมิ่งบนสมาร์ทโฟน (HTTPS / TLS 1.3):** เวลาเราเปิดแอปพลิเคชันดูวิดีโอออนไลน์ เช่น YouTube, Netflix หรือเข้าเว็บไซต์ที่ขึ้นต้นด้วย `https://` บนมือถือ เบราว์เซอร์และแอปฯ มักเลือกใช้อัลกอริทึม **ChaCha20** ซึ่งเป็น Stream Cipher สมัยใหม่ ในการเข้ารหัสข้อมูลที่รับ-ส่งระหว่างมือถือกับเซิร์ฟเวอร์ เนื่องจากทำงานได้รวดเร็วมากและประหยัดพลังงานแบตเตอรี่บนอุปกรณ์พกพา_
 
 ### ในชีวิตการทำงาน (Workplace / IT & Cybersecurity)
 _การเชื่อมต่อระบบเครือข่ายระยะไกล (VPN และ SSH): ในการทำงานสาย IT Support, System Administrator หรือ Network_
