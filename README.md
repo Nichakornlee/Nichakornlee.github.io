@@ -2,7 +2,7 @@
 
 ## ส่งงาน
 ### 1. GitHub Page
-_หน้าโปรไฟล์ของตัวเอง (Markdown / GitHub Pages)_
+_หน้าโปรไฟล์ของตัวเอง ( Markdown / GitHub Pages )_
 
 ลิงก์ส่งงาน: [My Profile](https://Nichakornlee.github.io/Profile)
 
