@@ -1,6 +1,6 @@
 ## Profile
-- Name :Nichakorn Chaichalong
-- Nickname : Nest
+- Name: Nichakorn Chaichalong
+- Nickname: Nest
 
 ## รูปภาพ
 
