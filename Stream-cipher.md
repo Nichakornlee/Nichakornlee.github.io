@@ -1,16 +1,11 @@
-# Open Authorization (OAuth)
+# Stream cipher
 
 ## คำนิยามจาก CISSP
-_The OAuth 2.0 authorization framework enables a third-party application to obtain limited access to an HTTP service, either on behalf of a resource owner by orchestrating an approval interaction between the resource owner and the HTTP service, or by allowing the third-party application to obtain access on its own behalf._
+_Stream Cipher: A symmetric key cipher where plaintext digits are combined with a pseudorandom cipher digit stream (keystream). In a stream cipher, each plaintext digit is encrypted one at a time with the corresponding digit of the keystream, to give a digit of the ciphertext stream._
 
-## คำนิยามจาก IETF
-_The OAuth 2.0 authorization framework enables a third-party
-   application to obtain limited access to an HTTP service, either on
-   behalf of a resource owner by orchestrating an approval interaction
-   between the resource owner and the HTTP service, or by allowing the
-   third-party application to obtain access on its own behalf.  This
-   specification replaces and obsoletes the OAuth 1.0 protocol described
-   in [RFC 5849](https://datatracker.ietf.org/doc/html/rfc5849)_
+## 2. นิยามจากแหล่งอื่นที่น่าเชื่อถือ (NIST CSRC Glossary)
+_Stream Cipher: A symmetric encryption algorithm that operates on a continuous stream of data, typically encrypting one bit or one byte at a time by combining the plaintext with a pseudorandom keystream using an exclusive-OR (XOR) operation._
+
 
 ## คำแปลจาก AI
 
