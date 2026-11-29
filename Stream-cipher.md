@@ -25,11 +25,11 @@
 
 ### ในชีวิตการทำงาน (Workplace / IT & Cybersecurity)
 * การเชื่อมต่อระบบเครือข่ายระยะไกล (VPN และ SSH): ในการทำงานสาย IT Support, System Administrator หรือ Network
-* 
+---  
 <style>
   .markdown-body > h1:first-child { display: none; }
 </style>
 
-[กลับไปหน้าหลัก](./)
+[กลับไปที่หน้าหลัก](./)
 
----
+
