@@ -1,4 +1,5 @@
 # Stream cipher
+>การเข้ารหัสแบบ Symmetric - Key Cryptography
 
 ## 1. คำนิยามจาก CISSP
  _Stream Cipher: A symmetric key cipher where plaintext digits are combined with a pseudorandom cipher digit stream (keystream). In a stream cipher, each plaintext digit is encrypted one at a time with the corresponding digit of the keystream, to give a digit of the ciphertext stream._
