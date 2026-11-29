@@ -1,36 +1,32 @@
-# Stream Cipher
+# Open Authorization (OAuth)
 
-## 1. นิยามตาม CISSP Glossary (ISC2)
-> **Stream Cipher:** A symmetric key cipher where plaintext digits are combined with a pseudorandom cipher digit stream (keystream). In a stream cipher, each plaintext digit is encrypted one at a time with the corresponding digit of the keystream, to give a digit of the ciphertext stream.
+## คำนิยามจาก CISSP
+_The OAuth 2.0 authorization framework enables a third-party application to obtain limited access to an HTTP service, either on behalf of a resource owner by orchestrating an approval interaction between the resource owner and the HTTP service, or by allowing the third-party application to obtain access on its own behalf._
 
-*(หมายเหตุ: แนะนำให้เข้าไปตรวจสอบตัวสะกดเป๊ะๆ ในหน้าเว็บ ISC2 CISSP Glossary อีกครั้งเพื่อความชัวร์ครับ)*
+## คำนิยามจาก IETF
+_The OAuth 2.0 authorization framework enables a third-party
+   application to obtain limited access to an HTTP service, either on
+   behalf of a resource owner by orchestrating an approval interaction
+   between the resource owner and the HTTP service, or by allowing the
+   third-party application to obtain access on its own behalf.  This
+   specification replaces and obsoletes the OAuth 1.0 protocol described
+   in [RFC 5849](https://datatracker.ietf.org/doc/html/rfc5849)_
 
----
+## คำแปลจาก AI
 
-## 2. นิยามจากแหล่งอื่นที่น่าเชื่อถือ (NIST Computer Security Resource Center)
-> **Stream Cipher:** A symmetric encryption algorithm that operates on a continuous stream of data, typically encrypting one bit or one byte at a time by combining the plaintext with a pseudorandom keystream using an exclusive-OR (XOR) operation.
-> 
-> *อ้างอิง: National Institute of Standards and Technology (NIST) - CSRC Glossary*
+### Claude
+_OAuth (Open Authorization) คือมาตรฐานเปิดสำหรับการมอบสิทธิ์ ที่ให้แอปพลิเคชันภายนอกเข้าถึงข้อมูลหรือบริการของผู้ใช้ได้ตามขอบเขตที่ผู้ใช้อนุญาต ผ่าน access token แทนการเปิดเผยรหัสผ่าน_
 
----
+### Chat GPT
+_OAuth คือมาตรฐานที่ช่วยให้เราสามารถอนุญาตให้แอปพลิเคชันหนึ่งเข้าถึงข้อมูลหรือบริการของอีกแอปพลิเคชันหนึ่งได้อย่างปลอดภัย โดยผู้ใช้เป็นผู้กำหนดสิทธิ์ในการเข้าถึง_
 
-## 3. คำแปลด้วย GenAI (อย่างน้อย 2 เครื่องมือ)
+## ตัวอย่างในโลกความเป็นจริง
+1. **แอปนัดหมายอย่าง Zoom ขอเข้าถึง Google Calendar**
+ตอนเชื่อมต่อบัญชี Google จะแสดงหน้าขออนุญาตขึ้นมา บอกว่าแอปจะดูและแก้ไขปฏิทินของเรา พอผู้ใช้งานกดอนุญาต แอปจะได้ access token ที่ใช้กับปฏิทินได้อย่างเดียว ไม่ได้รหัสผ่าน และเข้า Gmail หรือ Drive ไม่ได้
 
-### เครื่องมือที่ 1: Gemini
-**คำแปล:**
-**สตรีมไซเฟอร์ (Stream Cipher)** คืออัลกอริทึมการเข้ารหัสแบบสมมาตร (ใช้กุญแจเดียวกันในการเข้ารหัสและถอดรหัส) ที่ทำงานโดยการนำข้อมูลปกติ (Plaintext) มาเข้ารหัสทีละบิตหรือทีละไบต์อย่างต่อเนื่อง โดยนำข้อมูลนั้นมารวมกับชุดรหัสสุ่มเทียมที่เรียกว่า Keystream (มักใช้การดำเนินการทางตรรกศาสตร์แบบ XOR) เพื่อให้ได้ข้อมูลที่ถูกเข้ารหัสแล้ว (Ciphertext) ออกมาทีละส่วนตามลำดับ
+2. **แพลตฟอร์มสำหรับ deploy เว็บไซต์อย่าง Vercel เชื่อมต่อบัญชีด้วย GitHub**
+นักพัฒนาทำการกดปุุ่มเชื่อมต่อบัญชี GitHub แล้ว GitHub จะถามคำถามว่าอนุญาตให้เข้าถึง repository ไหนได้บ้าง จะให้ทั้งหมดหรือเลือกเฉพาะบางตัวก็ได้ จากนั้นแพลตฟอร์มจะดึงโค้ดเราไป build และ deploy ให้อัตโนมัติ โดยไม่จำเป็นต้องรู้รหัสผ่าน GitHub ของเรา
 
-### เครื่องมือที่ 2: ChatGPT
-**คำแปล:**
-**รหัสสตรีม (Stream Cipher)** เป็นวิธีการเข้ารหัสข้อมูลแบบสมมาตรที่ทำการเข้ารหัสข้อมูลทีละหน่วยย่อย (เช่น ทีละ 1 บิต หรือ 1 ไบต์) แทนที่จะเข้ารหัสทีละก้อนใหญ่ๆ โดยระบบจะสร้างสายข้อมูลสุ่มที่เรียกว่า Keystream ขึ้นมา แล้วนำไปรวมกับข้อมูลต้นฉบับทีละตัวเพื่อแปลงเป็นรหัสลับ ทำให้ทำงานได้รวดเร็วและเหมาะกับข้อมูลที่ส่งมาอย่างต่อเนื่อง
-
----
-
-## 4. ตัวอย่างในโลกความเป็นจริง (ชีวิตประจำวันและชีวิตการทำงาน)
-
-### ในชีวิตประจำวัน:
-* **การโทรผ่านเครือข่ายมือถือ (Mobile Voice Calls):** เมื่อเราโทรคุยโทรศัพท์ผ่านเครือข่าย 4G/5G เสียงพูดของเราจะถูกแปลงเป็นข้อมูลดิจิทัลและส่งออกไปอย่างต่อเนื่องแบบเรียลไทม์ ระบบเครือข่ายจะใช้ Stream Cipher (เช่น อัลกอริทึม **SNOW 3G** หรือ **ZUC**) เพื่อเข้ารหัสเสียงพูดของเราทีละบิตทันที ป้องกันไม่ให้ผู้ไม่หวังดีดักฟังสัญญาณกลางอากาศได้โดยไม่ทำให้เสียงดีเลย์
-* **การดูสตรีมมิ่งและท่องเว็บ (HTTPS / TLS 1.3):** เวลาเราดูวิดีโอ YouTube หรือเข้าเว็บไซต์ผ่านเบราว์เซอร์บนมือถือ แอปพลิเคชันมักใช้อัลกอริทึม **ChaCha20** (ซึ่งเป็น Stream Cipher สมัยใหม่) เพื่อเข้ารหัสข้อมูลที่รับ-ส่งระหว่างมือถือกับเซิร์ฟเวอร์ เพราะทำงานได้เร็วและประหยัดแบตเตอรี่บนอุปกรณ์พกพา
-
-### ในชีวิตการทำงาน (สาย IT / Cybersecurity):
-* **การเชื่อมต่อ VPN และ SSH:** ในการทำงานสาย IT หรือ Network Engineer เมื่อต้องรีโมตเข้าไปจัดการเซิร์ฟเวอร์ของบริษัทผ่าน SSH หรือเชื่อมต่อระบบเครือข่ายองค์กรผ่าน WireGuard VPN ระบบจะใช้ **ChaCha20-Poly1305** ในการเข้ารหัสทราฟฟิกข้อมูลทั้งหมดที่วิ่งผ่านอินเทอร์เน็ต เพื่อรักษาความลับของข้อมูลบริษัทด้วยความเร็วสูงและมีความหน่วง (Latency) ต่ำ
+## แหล่งข้อมูลอ้างอิง
+- [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary#o)
+- [Internet Engineering Task Force (IETF), RFC6749](https://datatracker.ietf.org/doc/html/rfc6749)
