@@ -6,6 +6,7 @@ _Stream Cipher: A symmetric key cipher where plaintext digits are combined with 
 
 ## 2. นิยามจากแหล่งอื่นที่น่าเชื่อถือ (NIST CSRC Glossary)
 _Stream Cipher: A symmetric encryption algorithm that operates on a continuous stream of data, typically encrypting one bit or one byte at a time by combining the plaintext with a pseudorandom keystream using an exclusive-OR (XOR) operation._
+อ้างอิง: [National Institute of Standards and Technology (NIST) - CSRC Glossary](https://csrc.nist.gov/glossary)
 
 ## 3. คำแปลด้วย GenAI (2 เครื่องมือ)
 
@@ -22,4 +23,4 @@ _Stream Cipher เป็นวิธีการเข้ารหัสข้�
 * **การเข้าเว็บไซต์และการดูวิดีโอสตรีมมิ่งบนสมาร์ทโฟน (HTTPS / TLS 1.3):** เวลาเราเปิดแอปพลิเคชันดูวิดีโอออนไลน์ (เช่น YouTube, Netflix) หรือเข้าเว็บไซต์ที่ขึ้นต้นด้วย `https://` บนมือถือ เบราว์เซอร์และแอปฯ มักเลือกใช้อัลกอริทึม **ChaCha20** (ซึ่งเป็น Stream Cipher สมัยใหม่) ในการเข้ารหัสข้อมูลที่รับ-ส่งระหว่างมือถือกับเซิร์ฟเวอร์ เนื่องจากทำงานได้รวดเร็วมากและประหยัดพลังงานแบตเตอรี่บนอุปกรณ์พกพา_
 
 ### ในชีวิตการทำงาน (Workplace / IT & Cybersecurity)
-_การเชื่อมต่อระบบเครือข่ายระยะไกล (VPN และ SSH): ในการทำงานสาย IT Support, System Administrator หรือ Networ_
+_การเชื่อมต่อระบบเครือข่ายระยะไกล (VPN และ SSH): ในการทำงานสาย IT Support, System Administrator หรือ Network_
