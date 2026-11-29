@@ -1,7 +1,6 @@
 ## Profile
 - Name :Nichakorn Chaichalong
-- Nick Name : Nest
-- Age : 22 ปี
+- Nickname : Nest
 
 ## รูปภาพ
 
