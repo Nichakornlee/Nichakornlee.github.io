@@ -14,7 +14,7 @@ _อธิบายคำนิยามและตัวอย่างกา�
 
 
 ### 3. X'Mas & NY 2027 Card - Steganography
-_เข้ารหัสข้อความในการ์ดอวยพรวันคริสต์มาส_
+_Steganography: การ์ดอวยพรคริสต์มาสและปีใหม่ 2027_
 
-- ลิงก์: [X'Mas & NY 2027 Card](https://Nichakornlee.github.io/Steg)
+ลิงก์ส่งงาน: [X'Mas & NY 2027 Card](https://Nichakornlee.github.io/Steg)
 
