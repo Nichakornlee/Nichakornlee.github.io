@@ -17,5 +17,5 @@ _อธิบายคำนิยามและตัวอย่างกา�
 _เข้ารหัสข้อความในการ์ดอวยพรวันคริสต์มาส_
 
 - วันที่ส่ง: 13/12/2026
-- ลิงก์: [Merry Christmas Card](https://Nichakornlee.github.io/Steg)
+- ลิงก์: [X'Mas & NY 2027 Card](https://Nichakornlee.github.io/Steg)
 
