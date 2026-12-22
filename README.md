@@ -32,7 +32,7 @@ _Steganography: การ์ดอวยพรคริสต์มาสแล�
 
 ### 2. Security Controls
 
-ลิงก์ส่งงาน: [CCTV](https://midrakfanpleng.github.io/CCTV) [Anticvirus]( https://midrakfanpleng.github.io/Anticvirus)
+ลิงก์ส่งงาน: [CCTV](https://midrakfanpleng.github.io/CCTV) , [Anticvirus]( https://midrakfanpleng.github.io/Anticvirus)
 
 
 ### 3. Let's Collab
