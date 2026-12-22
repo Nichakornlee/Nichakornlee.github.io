@@ -13,4 +13,4 @@
 
 ## ผลการทดลอง
 ### รัน `who` บน Server
-![](imags/root.png)
+![](images/root.png)
