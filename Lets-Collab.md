@@ -31,7 +31,9 @@ ssh <username>@<server-ip>
 
 ## ผลการทดลอง
 ### การ Add User
-![](images/root.png)
+![](images/adduser1.png)
+
+![](images/adduser2.png)
 
 ### ผล run คำสั่ง `who` บน Server
 ![](images/root.png)
