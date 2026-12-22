@@ -12,5 +12,10 @@
 | `phannakorn` | PuTTY (Windows) | pts/3 | 10.64.189.43 | 
 
 ## ผลการทดลอง
-### รัน `who` บน Server
+### ผลรัน `who` บน Server
 ![](images/root.png)
+
+### ผล run 'who' ฝั่ง User
+**1. nichakorn - PowerShell (Windows)**
+![](images/root.png)
+
