@@ -21,7 +21,7 @@
 
 
 **2. pakawat - Termius (Windows)**
-![](images/termius.png)
+![](images/termiuss.png)
 
 
 **3. auparima - git bash (Windows)**
