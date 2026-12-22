@@ -17,5 +17,14 @@
 
 ### ผล run 'who' ฝั่ง User
 **1. nichakorn - PowerShell (Windows)**
-![](images/root.png)
+![](images/powershell.png)
+
+
+**2. pakawat - Termius (Windows)**
+![](images/Termius.png)
+
+
+**3. auparima - git bash (Windows)**
+![](images/git.png)
+
 
