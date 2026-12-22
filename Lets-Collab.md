@@ -30,6 +30,9 @@ ssh <username>@<server-ip>
 
 
 ## ผลการทดลอง
+### การ Add User
+![](images/root.png)
+
 ### ผล run คำสั่ง `who` บน Server
 ![](images/root.png)
 
