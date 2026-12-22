@@ -6,7 +6,7 @@
 
 | User | แอป / ระบบที่ใช้ | Terminal | IP ใน `who` |
 |------|------------------|----------|-------------|
-| `nichakorn` | Termius (iOS) | pts/0 | 10.64.189.33 |
-| `matnalin` | a-Shell (iPadOS) | pts/1 | 10.64.189.163 |
-| `piyongkul` | PuTTY (Windows) | pts/2 | 10.64.189.90 |
-| `nathawat` | WebSSH (iPadOS) | pts/3 | 10.64.189.43 |
+| `nichakorn` | PowerShell (Windows) | pts/0 | 10.64.189.33 |
+| `pakawat` | Termius (Windows) | pts/1 | 10.64.189.163 |
+| `auparima` | git bash (Windows) | pts/2 | 10.64.189.90 |
+| `phannakorn` | PuTTY (Windows) | pts/3 | 10.64.189.43 |
