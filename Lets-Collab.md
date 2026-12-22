@@ -9,7 +9,7 @@
 | `nichakorn` | PowerShell (Windows) | pts/0 | 10.64.189.33 |
 | `pakawat` | Termius (Windows) | pts/1 | 10.64.189.163 |
 | `auparima` | git bash (Windows) | pts/2 | 10.64.189.90 |
-| `phannakorn` | PuTTY (Windows) | pts/3 | 10.64.189.43 |
+| `phannakorn` | PuTTY (Windows) | pts/3 | 10.64.189.43 | 
 
 ## ผลการทดลอง
 ### รัน `who` บน Server
