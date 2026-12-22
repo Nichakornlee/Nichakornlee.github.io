@@ -27,4 +27,4 @@ _Steganography: การ์ดอวยพรคริสต์มาสแล�
 ## ส่งงานกลุ่ม
 ###  Let's Collab
 
-ลิงก์ส่งงาน: [Integrity Checking](https://Nichakornlee.github.io/Lets-Collab)
+ลิงก์ส่งงาน: [Let's Collab](https://Nichakornlee.github.io/Lets-Collab)
