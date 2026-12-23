@@ -43,15 +43,15 @@ ssh <username>@<server-ip>
 ![](images/powershell.png)
 
 
-**2. pakawat - Termius (Windows)**
-![](images/termiuss.png)
+**2. pakawat - PuTTY (Windows)**   
+![](images/puttt.png)
 
 
 **3. auparima - git bash (Windows)**
 ![](images/git.png)
 
-**4. phannakorn - PuTTY (Windows)**
-![](images/puttt.png)
+**4. phannakorn - Termius (Windows)**
+![](images/termiuss.png)
 
 
 ## รายชื่อสมาชิกในกลุ่ม
