@@ -38,7 +38,7 @@ ssh <username>@<server-ip>
 ### ผล run คำสั่ง `who` บน Server
 ![](images/root.png)
 
-### ผล run คำสั่ง 'who' ฝั่ง User
+### ผล run คำสั่ง `who` ฝั่ง User
 **1. nichakorn - PowerShell (Windows)**
 ![](images/powershell.png)
 
