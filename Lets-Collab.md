@@ -9,9 +9,9 @@
 | User | แอป / ระบบที่ใช้ | Terminal | IP  |
 |------|------------------|----------|-------------|
 | `nichakorn` | PowerShell (Windows) | pts/0 | 10.64.189.33 |
-| `pakawat` | Termius (Windows) | pts/1 | 10.64.189.163 |
+| `pakawat` | PuTTY (Windows) | pts/1 | 10.64.189.163 |
 | `auparima` | git bash (Windows) | pts/2 | 10.64.189.90 |
-| `phannakorn` | PuTTY (Windows) | pts/3 | 10.64.189.43 | 
+| `phannakorn` | Termius (Windows) | pts/3 | 10.64.189.43 | 
 
 ## ขั้นตอนการทดลอง
 **1. ตรวจสอบหมายเลข IP ของเครื่อง CentOS 7:**  ใช้คำสั่ง `ifconfig` เพื่อดูเลข IP สำหรับใช้เชื่อมต่อ 
