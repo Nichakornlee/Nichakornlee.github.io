@@ -1,6 +1,6 @@
 # Nichakornlee.github.io
 
-## ส่งงาน
+## ส่งงานเดี่ยว
 ### 1. GitHub Page
 _หน้าโปรไฟล์ของตัวเอง ( Markdown / GitHub Pages )_
 
