@@ -27,7 +27,7 @@ _Steganography: การ์ดอวยพรคริสต์มาสแล�
 ## ส่งงานกลุ่ม
 ### 1. 5.3.5 Lab: Configure a Remote Access VPN , 5.3.6 Lab: Configure a VPN Connection iPad
 
-ลิงก์ส่งงาน: [ Lab](https://phannakorn0257.github.io/VPN)
+ลิงก์ส่งงาน: [ Lab](https://Nichakornlee.github.io/VPN)
 
 
 ### 2. Security Controls
