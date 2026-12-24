@@ -38,7 +38,7 @@ CCTV จัดเป็น Detective Control เนื่องจากมี�
 
 | No | Fullname | Student ID | Github Page |
 |:--:| :---     | :-------:  | :---:        |
-| 1  | Phannakorn Daranoi | 6630250257 | [phannakorn](https://phannakorn0257.github.io) |
-| 2  | Pakawat Chavapattanagul | 6630250346 | [pakawat](https://rapbeerpakawat-max.github.io) |
-| 3  | Auparima Iithianuntakasem | 6630250541 | [auparima](https://midrakfanpleng.github.io) |
-| 4  | Nichakorn Chaichalong | 6630250567 | [nichakorn](https://nichakornlee.github.io) |
+| 1  | Phannakorn Daranoi | 6630250257 | [phannakorn](https://phannakorn0257.github.io/CCTV) |
+| 2  | Pakawat Chavapattanagul | 6630250346 | [pakawat](https://rapbeerpakawat-max.github.io/CCTV) |
+| 3  | Auparima Iithianuntakasem | 6630250541 | [auparima](https://midrakfanpleng.github.io/CCTV) |
+| 4  | Nichakorn Chaichalong | 6630250567 | [nichakorn](https://nichakornlee.github.io/CCTV) |
