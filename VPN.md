@@ -8,10 +8,10 @@
 
 ## 👥 สมาชิกกลุ่ม
 
-1. [Phannakorn Daranoi](https://phannakorn0257.github.io) — 6630250257
-2. [Pakawat Chavapattanagul](https://rapbeerpakawat-max.github.io) — 6630250346
-3. [Auparima Itthianuntakasem](https://midrakfanpleng.github.io) — 6630250541
-4. [Nichakorn Chaichalong](https://nichakornlee.github.io) — 6630250567
+1. [Phannakorn Daranoi](https://phannakorn0257.github.io/VPN) — 6630250257
+2. [Pakawat Chavapattanagul](https://rapbeerpakawat-max.github.io/VPN) — 6630250346
+3. [Auparima Itthianuntakasem](https://midrakfanpleng.github.io/VPN) — 6630250541
+4. [Nichakorn Chaichalong](https://nichakornlee.github.io/VPN) — 6630250567
 
 ---
 
