@@ -207,6 +207,13 @@ iPad ในแล็บมีให้เลือก 3 ชนิด คือ L
 
 ---
 
+## 🎥 วิดีโอสรุปการทำแล็บ
+
+วิดีโอสรุปการทำแล็บ Remote Access VPN ของสมาชิกในกลุ่มนำเสนอแนวคิดพื้นฐาน ขั้นตอนการตั้งค่า pfSense และการเชื่อมต่อ VPN จาก iPad
+
+[▶️ วิดีโอสรุปการทำแล็บ](https://drive.google.com/drive/folders/1nFSqllr-A6abKd2FcuLkh1Gh00JKGU8u?usp=drive_link)
+
+---
 ## 📚 References
 
 1. CompTIA. *Security+ CertMaster Perform (V8)*, Lab 5.3.5: Configure a Remote Access VPN
