@@ -24,6 +24,11 @@ _Steganography: การ์ดอวยพรคริสต์มาสแล�
 ลิงก์ส่งงาน: [Integrity Checking](https://Nichakornlee.github.io/Integrity-Checking)
 
 
+### 5. Security Requirements
+
+ลิงก์:[ASVS-6.3.8](https://nichakornlee.github.io/ASVS-6.3.8) , [ASVS-16.3.1](https://nichakornlee.github.io/ASVS-16.3.1)
+
+
 ## ส่งงานกลุ่ม
 ### 1. 5.3.5 Lab: Configure a Remote Access VPN , 5.3.6 Lab: Configure a VPN Connection iPad
 
